@@ -1,0 +1,12 @@
+# The notebooks were run on Kaggle (Python 3, CUDA). Versions are minimums that the code was written for.
+torch>=2.0
+monai>=1.3
+nibabel>=5.0
+SimpleITK>=2.3
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+scikit-image>=0.21
+plotly>=5.0
+hd-bet>=2.0          # skull stripping (notebook 04)

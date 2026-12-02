@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "3D-VKAN: An Explainable Volumetric Mamba-KAN Fusion Network for Multi-Modal Brain Tumor Segmentation"
+type: software
+authors:
+  - family-names: "Noyon"
+    given-names: "Md. Motiur Rahman"
+  - family-names: "Sowud"
+    given-names: "Mahir Faisal"
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - brain tumor segmentation
+  - Mamba
+  - Kolmogorov-Arnold Networks
+  - explainable AI
+  - MRI

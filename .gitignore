@@ -1,0 +1,22 @@
+# medical images and masks: never commit patient data
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+data/*
+!data/README.md
+
+# model checkpoints and run outputs (large; share through GitHub Releases if needed)
+*.pt
+*.pth
+*.ckpt
+*_results.zip
+results/
+outputs/
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.DS_Store
