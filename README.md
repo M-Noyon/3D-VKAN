@@ -4,6 +4,12 @@ Final Year Design Project, Department of Computer Science and Engineering, Daffo
 
 3D-VKAN segments brain tumors in 3D MRI. It places **Volumetric Mamba** blocks in the encoder to capture context across the whole brain volume at linear cost, and **3D Kolmogorov-Arnold Network (KAN)** layers in the bottleneck and decoder, whose learned functions can be plotted. A KAN-based **modality gate** weighs the MRI sequences that are present, so one model works with any combination of T1, T1ce, T2 and FLAIR. The project also tests how well a model trained on public BraTS data transfers to thick-slice clinical MRI from Bangladeshi hospitals, and how much local fine-tuning helps.
 
+## Live demo
+
+**Try 3D-VKAN in your browser:** https://huggingface.co/spaces/MRNoyon/3D-VKAN
+
+Upload T1, T2 and FLAIR MRI files (.nii or .nii.gz), plus T1ce for Model B, and press **Run segmentation**. The model runs on your own computer, so no scan is uploaded anywhere. You can compare models, scroll through the slices, see the result in 3D, and get Dice scores if you also upload a tumor mask.
+
 ![3D-VKAN architecture](docs/figures/architecture.png)
 
 ## Highlights
